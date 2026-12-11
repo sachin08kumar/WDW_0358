@@ -36,6 +36,7 @@ h1 {
     color: black;                      /* Dark gray color for the title */
     font-size: 20px;                 /* Slightly larger font size */
     margin-top: 10px;                   /* Margin above and below the title */
+    width: 80%;                      /* Title takes full width of the box */
 }
 
 /* Product Description Styling */
@@ -47,7 +48,7 @@ h1 {
 
 /* Product Price Styling */
 .price {
-    color: red;                      /* Red color for the price */
+    color: rgb(46, 46, 201);                      /* Blue color for the price */
     font-size: 18px;                  /* Slightly larger font size */
     font-weight: bold;                /* Bold text for emphasis */
     margin-bottom: 15px;                 /* Margin above the price */
@@ -55,7 +56,7 @@ h1 {
 
 /* Button Styling */
 button {
-    background-color: yellow;        /* Yellow background */
+    background-color: rgb(3, 87, 121);        /* Yellow background */
     color: white;                     /* White text */
     border: none;                     /* No border */
     padding: 10px 20px;               /* Padding inside the button */
@@ -68,7 +69,14 @@ button {
     border-radius: 5px;               /* Rounded corners for the button */
 }
 
+.original-price {
+    text-decoration: line-through;   /* Strikethrough for original price */
+    color: gray;                      /* Gray color for the original price */
+    font-size: 14px;                  /* Slightly smaller font size */
+    margin-left: 10px;                /* Margin to the left of the original price */
+}
+
 /* Button Hover Effect */
 button:hover {
-    background-color: darkorange;     /* Darker orange on hover */
+    background-color: rgb(10, 10, 216);     /* Darker orange on hover */
 }
