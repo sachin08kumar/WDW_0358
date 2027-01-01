@@ -1,0 +1,54 @@
+body {
+            font-family: Arial;
+            background-color: lightgray;
+        }
+
+     h1 {
+    color: black;
+    margin-bottom: 30px;
+    font-size: 30px; 
+}
+.container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.box {
+    background-color: rgb(234, 240, 241);
+    padding: 40px;
+    width: 420px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 2px solid rgb(55, 55, 56);
+}
+input {
+background: transparent; 
+border: none; 
+border-bottom: 1px solid black; 
+padding: 3px 10px; 
+}
+
+  .profile-card {
+    display: inline-block;
+    width: 400px;                      
+    height: 500px;
+    background-color: white;        
+    border: 2px solid gray;        
+    border-radius: 8px;               
+    margin: 0 auto;                   
+    padding: 15px;     
+     }
+
+    button {
+    background-color: rgb(1, 17, 24);        /* Yellow background */
+    color: white;                     /* White text */
+    border: none;                     /* No border */
+    padding: 10px 20px;               /* Padding inside the button */
+    text-align: center;               /* Center the text */
+    text-decoration: none;            /* Remove underline from text */
+    display: inline-block;            /* Inline-block for proper spacing */
+    font-size: 16px;                  /* Font size for the button text */
+    margin-top: 10px;                 /* Margin above the button */
+    cursor: pointer;                  /* Pointer cursor on hover */
+    border-radius: 5px;               /* Rounded corners for the button */
+}
