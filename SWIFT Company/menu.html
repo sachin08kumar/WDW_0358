@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Swift</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html"><img class="logo" src="images/logo.svg" alt="Swift"></a>
+    <nav><a href="index.html">Home</a><a href="menu.html" class=active>Menu</a><a href="about.html">About Us</a><a href="login.html">Login</a></nav>
+  </header>
+
+  <form class="shop">
+    <div class="products">
+      <div class="card">
+        <img src="images/milk.jpg" alt="Milk">
+        <br><br><br>
+        <h3>Milk</h3>
+        <p>500 ml &middot; <b>₹30</b></p>
+        <input type="checkbox" id="milk">
+        <label class="btn" for="milk"></label>
+      </div>
+      <div class="card">
+        <img src="images/paneer.jpg" alt="Paneer">
+        <br><br>
+        <h3>Paneer</h3>
+        <p>200 g &middot; <b>₹90</b></p>
+        <input type="checkbox" id="paneer">
+        <label class="btn" for="paneer"></label>
+      </div>
+      <div class="card">
+        <img src="images/banana.png" alt="Bananas">
+        <br><br>
+        <h3>Bananas</h3>
+        <p>6 pieces &middot; <b>₹45</b></p>
+        <br>
+        <input type="checkbox" id="bananas">
+        <label class="btn" for="bananas"></label>
+      </div>
+      <div class="card">
+        <img src="images/apple.jpg" alt="Apples">
+        <h3>Apples</h3>
+        <p>4 pieces &middot; <b>₹120</b></p>
+        <br>
+        <input type="checkbox" id="apples">
+        <label class="btn" for="apples"></label>
+      </div>
+      <div class="card">
+        <img src="images/chips.png" alt="Potato Chips">
+        <h3>Potato Chips</h3>
+        <p>90 g &middot; <b>₹40</b></p>
+        <input type="checkbox" id="chips">
+        <label class="btn" for="chips"></label>
+      </div>
+      <div class="card">
+        <img src="images/cookies.jpg" alt="Cookies">
+        <h3>Cookies</h3>
+        <p>150 g &middot; <b>₹35</b></p>
+        <input type="checkbox" id="cookies">
+        <label class="btn" for="cookies"></label>
+      </div>
+      <div class="card">
+        <img src="images/orange-juice.png" alt="Orange Juice">
+        <h3>Orange Juice</h3>
+        <p>1 L &middot; <b>₹110</b></p>
+        <input type="checkbox" id="juice">
+        <label class="btn" for="juice"></label>
+      </div>
+      <div class="card">
+        <img src="images/cold-coffee.jpg" alt="Cold Coffee">
+        <h3>Cold Coffee</h3>
+        <p>200 ml &middot; <b>₹50</b></p>
+        <input type="checkbox" id="coffee">
+        <label class="btn" for="coffee"></label>
+      </div>
+    </div>
+    <aside class="cart">
+      <h2>Your Cart</h2>
+      <p class="empty">Your cart is empty.</p>
+      <div class="line line-milk"><span>Milk - ₹30</span><label for="milk">Remove</label></div>
+      <div class="line line-paneer"><span>Paneer - ₹90</span><label for="paneer">Remove</label></div>
+      <div class="line line-bananas"><span>Bananas - ₹45</span><label for="bananas">Remove</label></div>
+      <div class="line line-apples"><span>Apples - ₹120</span><label for="apples">Remove</label></div>
+      <div class="line line-chips"><span>Potato Chips - ₹40</span><label for="chips">Remove</label></div>
+      <div class="line line-cookies"><span>Cookies - ₹35</span><label for="cookies">Remove</label></div>
+      <div class="line line-juice"><span>Orange Juice - ₹110</span><label for="juice">Remove</label></div>
+      <div class="line line-coffee"><span>Cold Coffee - ₹50</span><label for="coffee">Remove</label></div>
+      <p class="count">Items: </p>
+      <p class="total">Total: ₹</p>
+      <button class="btn" type="reset">Clear cart</button>
+      <button class="btn" type="submit">Buy Now</button>
+    </aside>
+  </form>
+  <footer>&copy; 2027 Swift. An E-Commerce Clone project.</footer>
+</body>
+</html>
